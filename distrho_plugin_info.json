@@ -1,0 +1,114 @@
+{
+  "csd": "default.csd",
+  "description": "Csound DISTRHO plugin example",
+  "homepage": "https://github.com/nonameentername/csound-distrho-example",
+  "input_ports": [
+    {
+      "group_id": -3,
+      "hints": 0,
+      "name": "Input Left",
+      "symbol": "input_left"
+    },
+    {
+      "group_id": -3,
+      "hints": 0,
+      "name": "Input Right",
+      "symbol": "input_right"
+    }
+  ],
+  "label": "csound-distrho-example",
+  "license": "MIT",
+  "maker": "csound-distrho",
+  "name": "CsoundDistrhoExample",
+  "output_ports": [
+    {
+      "group_id": -3,
+      "hints": 0,
+      "name": "Output Left",
+      "symbol": "output_left"
+    },
+    {
+      "group_id": -3,
+      "hints": 0,
+      "name": "Output Right",
+      "symbol": "output_right"
+    }
+  ],
+  "parameters": [
+    {
+      "default_value": 0.6,
+      "description": "Master output volume",
+      "designation": 0,
+      "enumeration_values": {},
+      "group_id": -1,
+      "hints": 1,
+      "max_value": 1.0,
+      "midi_cc": 7,
+      "min_value": 0.0,
+      "name": "Volume",
+      "short_name": "vol",
+      "symbol": "V",
+      "unit": ""
+    },
+    {
+      "default_value": 2400.0,
+      "description": "Low-pass ladder filter cutoff frequency",
+      "designation": 0,
+      "enumeration_values": {},
+      "group_id": -1,
+      "hints": 1,
+      "max_value": 12000.0,
+      "midi_cc": 74,
+      "min_value": 120.0,
+      "name": "Cutoff",
+      "short_name": "cut",
+      "symbol": "cutoff",
+      "unit": "Hz"
+    },
+    {
+      "default_value": 0.25,
+      "description": "Low-pass ladder filter resonance",
+      "designation": 0,
+      "enumeration_values": {},
+      "group_id": -1,
+      "hints": 1,
+      "max_value": 0.9,
+      "midi_cc": 71,
+      "min_value": 0.0,
+      "name": "Resonance",
+      "short_name": "res",
+      "symbol": "resonance",
+      "unit": ""
+    },
+    {
+      "default_value": 0.25,
+      "description": "Envelope release time",
+      "designation": 0,
+      "enumeration_values": {},
+      "group_id": -1,
+      "hints": 1,
+      "max_value": 2.0,
+      "midi_cc": 72,
+      "min_value": 0.02,
+      "name": "Release",
+      "short_name": "rel",
+      "symbol": "release",
+      "unit": "s"
+    }
+  ],
+  "programs": [
+    "default"
+  ],
+  "state_values": {},
+  "ui": {
+    "debug": false,
+    "entry": "index.html",
+    "height": 290,
+    "resizable": true,
+    "root": "ui",
+    "width": 920
+  },
+  "unique_id": "CSex",
+  "uri": "https://github.com/nonameentername/csound-distrho-example",
+  "version": "0.0.1"
+}
