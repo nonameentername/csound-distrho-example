@@ -1,5 +1,7 @@
 # csound-distrho-example
 
+![csound-distrho-example](./images/csound_distrho_example.png)
+
 Example audio plugin (LV2 & VST3) built with [csound-distrho](https://github.com/nonameentername/csound-distrho) — no C++ compiler required.
 
 ## Project Layout
